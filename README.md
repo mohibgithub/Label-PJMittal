@@ -1,5 +1,4 @@
-![Uploading image.png…]()
-
+(https://designwavee.com/assets/atelier-workspace-Bb1P_lJq.png)
 
 # Label PJMittal
 
