@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Doblegh";
+  src: local("Doblegh"), local("Doblegh Regular"), local("Doblegh-Regular"), local("Doblegh Variable");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-serif: "Doblegh", "Syne", "DM Sans", sans-serif;
+  --font-display: "Doblegh", "Syne", "DM Sans", sans-serif;
+  --font-logo: "Clash Display", "DM Sans", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-canvas: #EFEEE9;
+  --color-surface: #F1ECE6;
+  --color-ink: #0F0F0F;
+  --color-ink-muted: #161616;
+  --color-bronze: #B16F31;
+}
+
+:root {
+  --bg-primary: #EFEEE9;
+  --bg-secondary: #F1ECE6;
+  --text-primary: #0F0F0F;
+  --text-secondary: #161616;
+  --accent-dark: #0F0F0F;
+  --accent-bronze: #B16F31;
+  --hairline: rgba(15, 15, 15, 0.12);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #0F0F0F;
+    color: #EFEEE9;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #0F0F0F;
+    outline-offset: 3px;
+  }
+}
+
+/* Fluid 24-column desktop / 4-column mobile editorial grid */
+.kavra-container {
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kavra-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .kavra-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .kavra-grid {
+    grid-template-columns: repeat(24, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+}
+
+/* Doblegh / Syne editorial titles + Clash Display brand logo */
+.font-editorial {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-logo {
+  font-family: var(--font-logo);
+}
+
+.clip-text {
+  overflow: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial Marquee */
+@keyframes kavra-marquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-kavra-marquee {
+  display: flex;
+  width: max-content;
+  animation: kavra-marquee 42s linear infinite;
+}
+
+.animate-kavra-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #EFEEE9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 15, 15, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kavra-marquee {
+    animation: none;
+  }
+}

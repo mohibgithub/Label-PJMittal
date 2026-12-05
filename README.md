@@ -1,6 +1,5 @@
 <img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/448a1365-0af8-4dfd-9962-9a0f15478fbb" />
 
-
 # Label PJMittal
 
 An editorial storefront concept for Label PJMittal, a contemporary couture and tailoring label. The experience presents seasonal collections, campaign imagery, a dress archive, and an interactive atelier configurator in a responsive React application.

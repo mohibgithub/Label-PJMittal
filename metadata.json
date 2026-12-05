@@ -1,0 +1,6 @@
+{
+  "name": "KAVRA Atelier",
+  "description": "Contemporary sculptural luxury fashion house · editorial homepage and bespoke garment atelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
