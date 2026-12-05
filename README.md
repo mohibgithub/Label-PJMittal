@@ -1,3 +1,6 @@
+![Uploading image.png…]()
+
+
 # Label PJMittal
 
 An editorial storefront concept for Label PJMittal, a contemporary couture and tailoring label. The experience presents seasonal collections, campaign imagery, a dress archive, and an interactive atelier configurator in a responsive React application.
