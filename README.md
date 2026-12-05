@@ -1,4 +1,5 @@
-[(https://designwavee.com/assets/atelier-workspace-Bb1P_lJq.png)](https://designwavee.com/assets/atelier-workspace-Bb1P_lJq.png)
+<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/448a1365-0af8-4dfd-9962-9a0f15478fbb" />
+
 
 # Label PJMittal
 
